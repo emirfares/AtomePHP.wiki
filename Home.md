@@ -26,7 +26,7 @@ NOTE: If there is an error related to `msvcr110.dll` download the latest version
 
   b. Linux :
 
-* `sudo apt-get install gcc make libzzip-dev libreadline-dev libxml2-dev libssl-dev libmcrypt-dev libcurl4-openssl-dev lib32bz2
+* `sudo apt-get install gcc make libzzip-dev libreadline-dev libxml2-dev libssl-dev libmcrypt-dev libcurl4-openssl-dev lib32bz2`
 * `cd /usr/local/src`
 * `wget http://www.php.net/distributions/php-<version>.tar.gzrsion>.tar.gz`
 * `tar zxvf php-<version>.tar.gz`
