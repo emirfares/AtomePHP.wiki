@@ -1,1 +1,1 @@
-http://www.open-dofus.net/
+http://www.emirfares.com
