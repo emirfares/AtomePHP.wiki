@@ -29,7 +29,7 @@ NOTE: If there is an error related to `msvcr110.dll` download the latest version
 
 * `sudo apt-get install gcc make libzzip-dev libreadline-dev libxml2-dev libssl-dev libmcrypt-dev libcurl4-openssl-dev lib32bz2`
 * `cd /usr/local/src`
-* `wget http://www.php.net/distributions/php-<version>.tar.gzrsion>.tar.gz`
+* `wget http://www.php.net/distributions/php-<version>.tar.gz`
 * `tar zxvf php-<version>.tar.gz`
 * `cd /usr/local/src/php-<version>`
 * `./configure --prefix=/usr --with-config-file-path=/etc --enable-maintainer-zts --with-mysql --with-mysqli --with-pdo-mysql --with-readline --enable-mbstring --enable-zip --enable-sockets --enable-sysvsem --enable-sysvshm --with-mhash --with-pcre-regex --with-gettext --enable-bcmath --enable-json --enable-pcntl --with-pear`
